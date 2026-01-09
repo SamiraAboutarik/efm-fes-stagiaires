@@ -1,13 +1,76 @@
+/* ===== Global ===== */
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #f5f9ff, #e7f1ff);
+  font-family: 'Segoe UI', sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* ===== Navbar ===== */
+.navbar-blue {
+  background: linear-gradient(90deg, #0a2540, #0d6efd);
+  box-shadow: 0 4px 10px rgba(13,110,253,0.3);
+}
+
+/* ===== Cards ===== */
+.stagiaire-card {
+  border: none;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(13,110,253,0.15);
+  transition: 0.3s ease;
+}
+
+.stagiaire-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(13,110,253,0.25);
+}
+
+.card-title {
+  color: #0a2540;
+  font-weight: 600;
+}
+
+/* ===== Form ===== */
+.form-blue {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(13,110,253,0.15);
+}
+
+/* ===== Inputs ===== */
+.form-control {
+  border-radius: 12px;
+}
+
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13,110,253,0.25);
+}
+
+/* ===== Search ===== */
+.search-input {
+  font-size: 1.05rem;
+  padding: 12px;
+}
+
+/* ===== Buttons ===== */
+.btn-primary {
+  background: linear-gradient(90deg, #0d6efd, #0a58ca);
+  border: none;
+}
+
+.btn-outline-danger {
+  border-radius: 10px;
+}
+
+/* ===== Image dans card ===== */
+.stagiaire-img {
+  height: 180px;
+  object-fit: cover;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.form-select {
+  border-radius: 12px;
 }
